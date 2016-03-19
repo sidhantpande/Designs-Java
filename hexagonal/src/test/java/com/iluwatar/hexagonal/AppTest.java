@@ -22,8 +22,6 @@
  */
 package com.iluwatar.hexagonal;
 
-import static org.junit.Assert.assertTrue;
-
 import org.junit.Test;
 
 /**
@@ -31,11 +29,9 @@ import org.junit.Test;
  */
 public class AppTest {
 
-  /**
-   * Rigourous Test :-)
-   */
   @Test
   public void testApp() {
-    assertTrue(true);
+    String[] args = {};
+    App.main(args);
   }
 }
