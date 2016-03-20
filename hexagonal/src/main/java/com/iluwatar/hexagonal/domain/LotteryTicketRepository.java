@@ -22,7 +22,7 @@
  */
 package com.iluwatar.hexagonal.domain;
 
-import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -35,6 +35,6 @@ public interface LotteryTicketRepository {
 
   Optional<LotteryTicket> findByUuid(UUID uuid);
   Optional<UUID> save(LotteryTicket ticket);
-  List<LotteryTicket> findAll();
+  Map<UUID, LotteryTicket> findAll();
   
 }
