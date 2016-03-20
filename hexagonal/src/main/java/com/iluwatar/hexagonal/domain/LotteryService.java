@@ -31,5 +31,5 @@ public interface LotteryService {
 
   LotteryTicketSubmitResult submitTicket(LotteryTicket ticket);
 
-  void checkTicketForPrize(LotteryTicket ticket);
+  LotteryTicketCheckResult checkTicketForPrize(LotteryTicket ticket);
 }
