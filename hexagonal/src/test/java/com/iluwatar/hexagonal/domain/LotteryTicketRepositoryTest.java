@@ -46,10 +46,10 @@ public class LotteryTicketRepositoryTest {
     LotteryTicketRepository repository = new LotteryTicketRepositoryMock();
     assertEquals(repository.findAll().size(), 0);
     LotteryTicket ticket = createLotteryTicket();
-    Optional<UUID> uuid = repository.save(ticket);
-    assertTrue(uuid.isPresent());
+    Optional<LotteryTicketId> id = repository.save(ticket);
+    assertTrue(id.isPresent());
     assertEquals(repository.findAll().size(), 1);
-    Optional<LotteryTicket> optionalTicket = repository.findByUuid(uuid.get());
+    Optional<LotteryTicket> optionalTicket = repository.findById(id.get());
     assertTrue(optionalTicket.isPresent());
   }
   
