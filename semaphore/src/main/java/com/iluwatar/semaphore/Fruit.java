@@ -23,7 +23,7 @@
 package com.iluwatar.semaphore;
 
 /**
- * Fruit.
+ * Fruit is a resource stored in a FruitBowl. 
  */
 public class Fruit {
 
