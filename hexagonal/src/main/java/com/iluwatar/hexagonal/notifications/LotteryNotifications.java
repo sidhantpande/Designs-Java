@@ -33,6 +33,6 @@ public interface LotteryNotifications {
   
   void notifyTicketSubmitted(PlayerDetails details);
   void notifyNoWin(PlayerDetails details);
-  void notifyPrize(PlayerDetails details);
+  void notifyPrize(PlayerDetails details, int prizeAmount);
 
 }
