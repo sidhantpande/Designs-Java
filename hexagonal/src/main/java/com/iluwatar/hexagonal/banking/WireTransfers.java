@@ -24,12 +24,13 @@ package com.iluwatar.hexagonal.banking;
 
 /**
  * 
- * Interface to the lottery service provider's bank account.
+ * Interface to bank accounts.
  *
  */
 public interface WireTransfers {
 
-  int getCurrentFundsAmount();
-  boolean transferFunds(int amount, String receiverBankAccountNumber);
+  void setFunds(String bankAccount, int amount);
+  int getFunds(String bankAccount);
+  boolean transferFunds(int amount, String sourceBackAccount, String destinationBankAccount);
   
 }
