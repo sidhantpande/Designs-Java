@@ -25,6 +25,8 @@ package com.iluwatar.hexagonal.banking;
 import java.util.HashMap;
 import java.util.Map;
 
+import com.iluwatar.hexagonal.domain.LotteryConstants;
+
 /**
  * 
  * Banking implementation
@@ -35,7 +37,7 @@ public class WireTransfersImpl implements WireTransfers {
   private static Map<String, Integer> accounts = new HashMap<>();
   
   static {
-    accounts.put("123-123", 50000);
+    accounts.put(LotteryConstants.SERVICE_BANK_ACCOUNT, LotteryConstants.SERVICE_BANK_ACCOUNT_SALDO);
   }
   
   @Override
