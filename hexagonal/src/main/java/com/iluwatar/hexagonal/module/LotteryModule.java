@@ -23,7 +23,7 @@
 package com.iluwatar.hexagonal.module;
 
 import com.google.inject.AbstractModule;
-import com.iluwatar.hexagonal.banking.InMemoryBank;
+import com.iluwatar.hexagonal.banking.MongoBank;
 import com.iluwatar.hexagonal.banking.WireTransfers;
 import com.iluwatar.hexagonal.database.LotteryTicketRepository;
 import com.iluwatar.hexagonal.database.MongoTicketRepository;
@@ -38,6 +38,6 @@ public class LotteryModule extends AbstractModule {
   protected void configure() {
     bind(LotteryTicketRepository.class).to(MongoTicketRepository.class);
     bind(LotteryNotifications.class).to(StdOutNotifications.class);
-    bind(WireTransfers.class).to(InMemoryBank.class);
+    bind(WireTransfers.class).to(MongoBank.class);
   }
 }
