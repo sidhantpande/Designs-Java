@@ -5,7 +5,7 @@
 - The project demonstrates how to solve common software design problems using standard patterns.
 - The code for each pattern lives directly in this repository, alongside its explanatory README.
 - These readmes are published on the java-design-patterns.com website.
-- Another repository (https://github.com/iluwatar/java-design-patterns-vuepress-web) handles the deployment of the website.
+- Another repository (https://github.com/sidhantpande/Designs-Java-vuepress-web) handles the deployment of the website.
 
 ## Stack
 - **Java 21**: The primary programming language used for pattern implementations.
@@ -19,7 +19,7 @@
 - [Java SE 21 Documentation](https://docs.oracle.com/en/java/javase/21/docs/api/)
 - [Maven Official Documentation](https://maven.apache.org/guides/index.html)
 - [JUnit 5 User Guide](https://junit.org/junit5/docs/current/user-guide/)
-- [Project Wiki](https://github.com/iluwatar/java-design-patterns/wiki)
+- [Project Wiki](https://github.com/sidhantpande/Designs-Java/wiki)
 
 ## Structure
 - `/pom.xml`: The root Maven configuration file that defines global dependencies and lists all pattern modules.

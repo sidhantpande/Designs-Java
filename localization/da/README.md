@@ -4,11 +4,11 @@
 
 # Designmønstre implementeret i Java
 
-![Java CI](https://github.com/iluwatar/java-design-patterns/workflows/Java%20CI/badge.svg)
-[![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/iluwatar/java-design-patterns/master/LICENSE.md)
+![Java CI](https://github.com/sidhantpande/Designs-Java/workflows/Java%20CI/badge.svg)
+[![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/sidhantpande/Designs-Java/master/LICENSE.md)
 [![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=iluwatar_java-design-patterns&metric=ncloc)](https://sonarcloud.io/dashboard?id=iluwatar_java-design-patterns)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=iluwatar_java-design-patterns&metric=coverage)](https://sonarcloud.io/dashboard?id=iluwatar_java-design-patterns)
-[![Join the chat at https://gitter.im/iluwatar/java-design-patterns](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/iluwatar/java-design-patterns?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Join the chat at https://gitter.im/sidhantpande/Designs-Java](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/sidhantpande/Designs-Java?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-267-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
@@ -38,7 +38,7 @@ Alle designs bør være så simple som muligt. Du bør starte med KISS, YAGNI, o
 Når du først er bekendt med disse begreber, kan du begynde at bore ned i 
 [tilgængelige designmønstre](https://java-design-patterns.com/patterns/) ved at anvende en af disse tilgange:
 
- - Søg efter et specifikt mønster ved navn. Kan du ikke finde et? Rapportér venligst et nyt mønster [her](https://github.com/iluwatar/java-design-patterns/issues).
+ - Søg efter et specifikt mønster ved navn. Kan du ikke finde et? Rapportér venligst et nyt mønster [her](https://github.com/sidhantpande/Designs-Java/issues).
  - Brug tags såsom `Performance`, `Gang of Four` eller `Data access`.
  - Brug mønsterkategorier, såsom `Creational`, `Behavioral`, og andre.
 
@@ -47,7 +47,7 @@ Forhåbentlig finder du de objektorienterede løsninger, der præsenteres på de
 # Hvordan man bidrager
 
 Hvis du er villig til at bidrage til projektet, finder du relevante oplysninger i 
-vores [developer wiki](https://github.com/iluwatar/java-design-patterns/wiki). Vi vil hjælpe dig og besvare dine spørgsmål i [Gitter chatroom](https://gitter.im/iluwatar/java-design-patterns).
+vores [developer wiki](https://github.com/sidhantpande/Designs-Java/wiki). Vi vil hjælpe dig og besvare dine spørgsmål i [Gitter chatroom](https://gitter.im/sidhantpande/Designs-Java).
 
 # Licens
 

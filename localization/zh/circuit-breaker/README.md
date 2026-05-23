@@ -299,7 +299,7 @@ public class DefaultCircuitBreaker implements CircuitBreaker {
 
 ## 相关模式
 
-- [Retry Pattern](https://github.com/iluwatar/java-design-patterns/tree/master/retry)
+- [Retry Pattern](https://github.com/sidhantpande/Designs-Java/tree/master/retry)
 
 ## 真实世界例子
 

@@ -213,7 +213,7 @@ Trade-Offs:
 ## Related Patterns
 
 - Bulkhead: Can be used to isolate different parts of the system to prevent failures from spreading across the system
-- [Retry Pattern](https://github.com/iluwatar/java-design-patterns/tree/master/retry): Can be used in conjunction with the Circuit Breaker pattern to retry failed operations before opening the circuit
+- [Retry Pattern](https://github.com/sidhantpande/Designs-Java/tree/master/retry): Can be used in conjunction with the Circuit Breaker pattern to retry failed operations before opening the circuit
 
 ## References and Credits
 

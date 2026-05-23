@@ -4,7 +4,7 @@
 
 # 设计模式Java版
 
-![Java CI with Maven](https://github.com/iluwatar/java-design-patterns/workflows/Java%20CI/badge.svg) [](https://raw.githubusercontent.com/iluwatar/java-design-patterns/master/LICENSE.md)![License MIT](https://img.shields.io/badge/license-MIT-blue.svg) [](https://gitter.im/iluwatar/java-design-patterns?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)![Join the chat at https://gitter.im/iluwatar/java-design-patterns](https://badges.gitter.im/Join%20Chat.svg) [](https://sonarcloud.io/dashboard?id=iluwatar_java-design-patterns)![Sonarcloud Status](https://sonarcloud.io/api/project_badges/measure?project=iluwatar_java-design-patterns&metric=alert_status)
+![Java CI with Maven](https://github.com/sidhantpande/Designs-Java/workflows/Java%20CI/badge.svg) [](https://raw.githubusercontent.com/sidhantpande/Designs-Java/master/LICENSE.md)![License MIT](https://img.shields.io/badge/license-MIT-blue.svg) [](https://gitter.im/sidhantpande/Designs-Java?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)![Join the chat at https://gitter.im/sidhantpande/Designs-Java](https://badges.gitter.im/Join%20Chat.svg) [](https://sonarcloud.io/dashboard?id=iluwatar_java-design-patterns)![Sonarcloud Status](https://sonarcloud.io/api/project_badges/measure?project=iluwatar_java-design-patterns&metric=alert_status)
 
 # 介绍
 
@@ -26,13 +26,13 @@
 
 - 使用难度标签： `入门难度` ， `中等难度`和`专家难度` 。
 - 使用模式分类`创建型` ，`行为型`和其他类别。
-- 搜索特定的模式。一个也找不到？请[在这里](https://github.com/iluwatar/java-design-patterns/issues)反馈新模式。
+- 搜索特定的模式。一个也找不到？请[在这里](https://github.com/sidhantpande/Designs-Java/issues)反馈新模式。
 
 希望您在本站上找到的面向对象解决方案能够对您的体系结构很有用，并在学习它们的时候能够像我们开发它们一样有趣。
 
 # 如何做出贡献
 
-如果您愿意为该项目做出贡献，则可以在我们的[开发人员Wiki中](https://github.com/iluwatar/java-design-patterns/wiki)找到相关信息。我们将在[Gitter聊天室](https://gitter.im/iluwatar/java-design-patterns)为您提供帮助并回答您的问题。
+如果您愿意为该项目做出贡献，则可以在我们的[开发人员Wiki中](https://github.com/sidhantpande/Designs-Java/wiki)找到相关信息。我们将在[Gitter聊天室](https://gitter.im/sidhantpande/Designs-Java)为您提供帮助并回答您的问题。
 
 # 许可证
 

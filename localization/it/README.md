@@ -4,11 +4,11 @@
 
 # Modelli di progettazione in Java
 
-![Java CI](https://github.com/iluwatar/java-design-patterns/workflows/Java%20CI/badge.svg)
-[![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/iluwatar/java-design-patterns/master/LICENSE.md)
+![Java CI](https://github.com/sidhantpande/Designs-Java/workflows/Java%20CI/badge.svg)
+[![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/sidhantpande/Designs-Java/master/LICENSE.md)
 [![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=iluwatar_java-design-patterns&metric=ncloc)](https://sonarcloud.io/dashboard?id=iluwatar_java-design-patterns)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=iluwatar_java-design-patterns&metric=coverage)](https://sonarcloud.io/dashboard?id=iluwatar_java-design-patterns)
-[![Join the chat at https://gitter.im/iluwatar/java-design-patterns](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/iluwatar/java-design-patterns?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Join the chat at https://gitter.im/sidhantpande/Designs-Java](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/sidhantpande/Designs-Java?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-233-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
@@ -46,7 +46,7 @@ Quando hai familiarizzato con questi concetti puoi cominciare a immergerti nei
 [design patterns disponibili](https://java-design-patterns.com/patterns/) utilizzando
 uno dei seguenti approcci:
 
- - Cercando uno specifico pattern tramite il nome. Non riesci a trovarlo? Allora comunicacelo [qui](https://github.com/iluwatar/java-design-patterns/issues).
+ - Cercando uno specifico pattern tramite il nome. Non riesci a trovarlo? Allora comunicacelo [qui](https://github.com/sidhantpande/Designs-Java/issues).
  - Usando tags come `Performance`, `Gang of four` o `Data access`.
  - Usando categorie appartenenti ai patterns come `Creational`, `Behavioral`, etc.
 
@@ -56,8 +56,8 @@ ti diverta a impararle come abbiamo fatto noi nell' implementarle.
 # Come contribuire 
 
 Se desideri contribuire al progetto puoi trovare le informazioni necessarie nella nostra pagina 
-[wiki](https://github.com/iluwatar/java-design-patterns/wiki). Ti aiuteremo a rispondere a
-ogni tua domanda nella [chatroom Gitter](https://gitter.im/iluwatar/java-design-patterns).
+[wiki](https://github.com/sidhantpande/Designs-Java/wiki). Ti aiuteremo a rispondere a
+ogni tua domanda nella [chatroom Gitter](https://gitter.im/sidhantpande/Designs-Java).
 
 # Licenza
 

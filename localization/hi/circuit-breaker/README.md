@@ -311,7 +311,7 @@ public class DefaultCircuitBreaker implements CircuitBreaker {
 
 ## संबंधित पैटर्न
 
-- [Retry Pattern](https://github.com/iluwatar/java-design-patterns/tree/master/retry)
+- [Retry Pattern](https://github.com/sidhantpande/Designs-Java/tree/master/retry)
 
 ## वास्तविक दुनिया के उदाहरण
 

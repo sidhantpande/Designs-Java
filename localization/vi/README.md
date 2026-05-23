@@ -27,7 +27,7 @@ Một khi đã quen với các khái niệm, bạn có thể bắt đầu đào 
 [các mẫu thiết kế hiện có](https://java-design-patterns.com/patterns/)
 bằng các cách tiếp cận sau
 
- - Tìm kiếm một mẫu thiết kế cụ thể bằng tên. Nếu không tìm thấy, vui lòng yêu cầu một mẫu mới [ở đây](https://github.com/iluwatar/java-design-patterns/issues).
+ - Tìm kiếm một mẫu thiết kế cụ thể bằng tên. Nếu không tìm thấy, vui lòng yêu cầu một mẫu mới [ở đây](https://github.com/sidhantpande/Designs-Java/issues).
  - Sử dụng đánh dấu (tag) như `Performance`, `Gang of Four` hoặc `Data access`.
  - Sử dụng danh mục như `Creational`, `Behavioral`, vân vân.
 
@@ -35,8 +35,8 @@ Mong rằng những giải pháp hướng đối tượng ở đây sẽ mang l�
 
 # Đóng góp
 
-Nếu bạn mong muốn đóng góp cho dự án, bạn có thể tìm kiếm thông tin liên quan ở [wiki cho nhà phát triển](https://github.com/iluwatar/java-design-patterns/wiki).
-Chúng tôi sẽ giúp trả lời câu hỏi của bạn ở [Gitter](https://gitter.im/iluwatar/java-design-patterns).
+Nếu bạn mong muốn đóng góp cho dự án, bạn có thể tìm kiếm thông tin liên quan ở [wiki cho nhà phát triển](https://github.com/sidhantpande/Designs-Java/wiki).
+Chúng tôi sẽ giúp trả lời câu hỏi của bạn ở [Gitter](https://gitter.im/sidhantpande/Designs-Java).
 
 # Giấy phép
 

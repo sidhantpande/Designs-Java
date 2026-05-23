@@ -449,4 +449,4 @@ Utilice el Patrón de Comprobación de Salud cuando:
 - Timeout Pattern
 
 ## Créditos
-Inspirado en el patrón Health Check API de [microservices.io](https://microservices.io/patterns/observability/health-check-api.html), y el tema [#2695](https://github.com/iluwatar/java-design-patterns/issues/2695) en el repositorio de patrones de diseño Java de iluwatar.
+Inspirado en el patrón Health Check API de [microservices.io](https://microservices.io/patterns/observability/health-check-api.html), y el tema [#2695](https://github.com/sidhantpande/Designs-Java/issues/2695) en el repositorio de patrones de diseño Java de iluwatar.

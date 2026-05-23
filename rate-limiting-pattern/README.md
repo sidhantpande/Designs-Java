@@ -325,4 +325,4 @@ This example highlights how the Rate Limiter pattern supports various throttling
 - [AWS API Gateway Throttling](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html)
 - *Designing Data-Intensive Applications* by Martin Kleppmann
 - [Resilience4j](https://resilience4j.readme.io/)
-- Java Design Patterns Project: [java-design-patterns](https://github.com/iluwatar/java-design-patterns)
+- Java Design Patterns Project: [java-design-patterns](https://github.com/sidhantpande/Designs-Java)

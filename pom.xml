@@ -4,7 +4,7 @@
     This project is licensed under the MIT license. Module model-view-viewmodel is using ZK framework licensed under LGPL (see lgpl-3.0.txt).
 
     The MIT License
-    Copyright © 2014-2022 Ilkka Seppälä
+    Copyright © 2014-2022 Sidhant Pande
 
     Permission is hereby granted, free of charge, to any person obtaining a copy
     of this software and associated documentation files (the "Software"), to deal
@@ -27,7 +27,7 @@
 -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>com.iluwatar</groupId>
+  <groupId>com.sidhantpande</groupId>
   <artifactId>java-design-patterns</artifactId>
   <version>1.26.0-SNAPSHOT</version>
   <packaging>pom</packaging>
@@ -65,8 +65,8 @@
     <!-- SonarCloud -->
     <sonar-maven-plugin.version>5.1.0.4751</sonar-maven-plugin.version>
     <sonar.host.url>https://sonarcloud.io</sonar.host.url>
-    <sonar.organization>iluwatar</sonar.organization>
-    <sonar.projectKey>iluwatar_java-design-patterns</sonar.projectKey>
+    <sonar.organization>sidhantpande</sonar.organization>
+    <sonar.projectKey>sidhantpande_Designs-Java</sonar.projectKey>
     <sonar.moduleKey>${project.artifactId}</sonar.moduleKey>
     <sonar.projectName>Java Design Patterns</sonar.projectName>
   </properties>
@@ -445,8 +445,8 @@
             </licenseSet>
           </licenseSets>
           <properties>
-            <owner>Ilkka Seppälä</owner>
-            <email>iluwatar@gmail.com</email>
+            <owner>Sidhant Pande</owner>
+            <email>74181527+Sidhant185@users.noreply.github.com</email>
           </properties>
         </configuration>
         <executions>

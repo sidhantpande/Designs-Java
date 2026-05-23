@@ -52,7 +52,7 @@ In the provided example, a Promise is used to download files and perform operati
 public class App {
 
   private static final String DEFAULT_URL =
-      "https://raw.githubusercontent.com/iluwatar/java-design-patterns/master/promise/README.md";
+      "https://raw.githubusercontent.com/sidhantpande/Designs-Java/master/promise/README.md";
   private final ExecutorService executor;
 
   private App() {
@@ -122,8 +122,8 @@ In this code, the `Promise` class is used to create promises for various operati
 Program output:
 
 ```
-08:19:33.036 [pool-1-thread-2] INFO com.iluwatar.promise.Utility -- Downloading contents from url: https://raw.githubusercontent.com/iluwatar/java-design-patterns/master/promise/README.md
-08:19:33.036 [pool-1-thread-1] INFO com.iluwatar.promise.Utility -- Downloading contents from url: https://raw.githubusercontent.com/iluwatar/java-design-patterns/master/promise/README.md
+08:19:33.036 [pool-1-thread-2] INFO com.iluwatar.promise.Utility -- Downloading contents from url: https://raw.githubusercontent.com/sidhantpande/Designs-Java/master/promise/README.md
+08:19:33.036 [pool-1-thread-1] INFO com.iluwatar.promise.Utility -- Downloading contents from url: https://raw.githubusercontent.com/sidhantpande/Designs-Java/master/promise/README.md
 08:19:33.419 [pool-1-thread-2] INFO com.iluwatar.promise.Utility -- File downloaded at: /var/folders/sg/9_st37nn5hq_bfhp8hw2dcrw0000gp/T/promise_pattern12403918065536844551.tmp
 08:19:33.419 [pool-1-thread-1] INFO com.iluwatar.promise.Utility -- File downloaded at: /var/folders/sg/9_st37nn5hq_bfhp8hw2dcrw0000gp/T/promise_pattern11215446820862558571.tmp
 08:19:33.419 [pool-1-thread-1] INFO com.iluwatar.promise.App -- Line count is: 164
